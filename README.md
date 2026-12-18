@@ -1,4 +1,4 @@
-# DevOps Task Manager
+# DevOps Task Manager test app
 
 A simple Task Management API built using Python Flask.
 
